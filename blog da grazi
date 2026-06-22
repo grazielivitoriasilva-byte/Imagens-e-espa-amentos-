@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog da Grazi | Beleza e Autocuidado</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#" class="active">Início</a></li>
+                    <li><a href="#">Dicas</a></li>
+                    <li><a href="#">Rotinas</a></li>
+                    <li><a href="#">Sobre mim</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="welcome-section">
+        <div class="welcome-container">
+            <span class="author-name">Por Grazi</span>
+            <h1 class="main-title">Blog da Grazi</h1>
+            <p class="welcome-subtitle">Bem vindos ao meu blog, aqui vou compartilhar dicas de beleza e auto cuidado</p>
+            <div class="decorative-line"></div>
+        </div>
+    </section>
+
+    <main class="main-content">
+
+        <section class="hero-section">
+            <div class="hero-image-wrapper">
+                <img src="https://picsum.photos/1200/600?random=10" alt="Destaque de autocuidado" class="responsive-img hero-img">
+                <div class="hero-overlay">
+                    <span class="category-tag">Rotina Matinal</span>
+                    <h2>Como criar um momento de pausa no seu dia a dia</h2>
+                    <p>Pequenos hábitos de carinho com você mesma que mudam a energia da semana.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="articles-grid">
+            
+            <article class="card">
+                <div class="card-image-box">
+                    <img src="https://picsum.photos/600/400?random=11" alt="Cuidados com a pele" class="responsive-img">
+                </div>
+                <div class="card-body">
+                    <span class="category-tag">Pele</span>
+                    <h3>Os pilares do skincare minimalista</h3>
+                    <p>Descubra como uma rotina simples e com poucos produtos pode trazer resultados surpreendentes.</p>
+                    <a href="#" class="read-more">Ler post completo &rarr;</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image-box">
+                    <img src="https://picsum.photos/600/400?random=12" alt="Bem-estar" class="responsive-img">
+                </div>
+                <div class="card-body">
+                    <span class="category-tag">Bem-Estar</span>
+                    <h3>Autoestima e o ritual do banho</h3>
+                    <p>Transformando um hábito diário em um verdadeiro spa relaxante dentro de casa.</p>
+                    <a href="#" class="read-more">Ler post completo &rarr;</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image-box">
+                    <img src="https://picsum.photos/600/400?random=13" alt="Organização" class="responsive-img">
+                </div>
+                <div class="card-body">
+                    <span class="category-tag">Inspiração</span>
+                    <h3>Organizando seu espaço de beleza</h3>
+                    <p>Dicas práticas de como o desapego e a organização dos seus produtos trazem leveza visual.</p>
+                    <a href="#" class="read-more">Ler post completo &rarr;</a>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Blog da Grazi. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
